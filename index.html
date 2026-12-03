@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | IT & Cloud Systems Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">Alex<span>.</span>IT</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Systems Engineer &amp; Cloud Architect</p>
+          <h1>Resilient infrastructure, automated workflows, and zero-trust security.</h1>
+          <p class="hero-copy">
+            I design, automate, and maintain high-availability cloud environments, Linux/Windows server fleets,
+            and CI/CD pipelines that keep production systems fast and observable.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>99.98%</strong>
+              <span>Production Uptime</span>
+            </div>
+            <div>
+              <strong>45+</strong>
+              <span>Automated Pipelines</span>
+            </div>
+            <div>
+              <strong>6 yrs</strong>
+              <span>Enterprise IT</span>
+            </div>
+          </div>
+        </div>
+        <aside class="terminal-card" aria-label="System status snapshot">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">prod-us-east-1 ~ healthcheck</span>
+          </div>
+          <pre class="terminal-body"><code>$ systemctl status k3s-cluster terraform-drift
+● k3s-cluster.service     active (running) · 3/3 nodes ready
+● terraform-drift.timer   active (waiting) · next run in 14m
+$ check-iam --mfa-enforced --least-privilege
+[OK] 100% privileged accounts behind SSO + hardware MFA
+[OK] Automated snapshots verified (RPO &lt; 15m)</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Capabilities</h2>
+          <p>Practical tooling across cloud platforms, automation, networking, and observability.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Cloud &amp; Containers</h3>
+            <p>Multi-AZ architecture, Kubernetes, Docker, serverless compute, and cost governance.</p>
+            <ul class="tag-list">
+              <li>AWS</li>
+              <li>Azure</li>
+              <li>Kubernetes</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Infrastructure as Code &amp; CI/CD</h3>
+            <p>Version-controlled provisioning, configuration management, and automated deployments.</p>
+            <ul class="tag-list">
+              <li>Terraform</li>
+              <li>Ansible</li>
+              <li>GitHub Actions</li>
+              <li>GitLab CI</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Systems &amp; Networking</h3>
+            <p>Hardened Linux and Windows Server administration, VLANs, BGP/VPN routing, and DNS.</p>
+            <ul class="tag-list">
+              <li>Linux (RHEL/Ubuntu)</li>
+              <li>Active Directory</li>
+              <li>WireGuard / BGP</li>
+              <li>Nginx / Traefik</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Security &amp; Monitoring</h3>
+            <p>IAM least privilege, vulnerability patching, centralized telemetry, and incident response.</p>
+            <ul class="tag-list">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>SIEM / CrowdStrike</li>
+              <li>Vault / KMS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Projects</h2>
+          <p>Filter by domain to inspect architecture highlights and measurable outcomes.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+          <button class="filter-btn" data-filter="infra">Infrastructure</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card project-card" data-category="cloud">
+            <div class="project-meta">Cloud &amp; DevOps</div>
+            <h3>Self-Healing Kubernetes &amp; GitOps Platform</h3>
+            <p>
+              Provisioned multi-environment clusters with Terraform and ArgoCD, cutting deployment lead time
+              from 90 minutes to under 7 minutes with automated rollbacks.
+            </p>
+            <ul class="tag-list">
+              <li>Terraform</li>
+              <li>Kubernetes</li>
+              <li>ArgoCD</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="security">
+            <div class="project-meta">Security</div>
+            <h3>Zero-Trust VPN &amp; Automated Patch Compliance</h3>
+            <p>
+              Replaced legacy perimeter VPNs with identity-aware WireGuard mesh access and Ansible playbooks
+              that enforce weekly OS security updates across 250+ servers.
+            </p>
+            <ul class="tag-list">
+              <li>WireGuard</li>
+              <li>Ansible</li>
+              <li>SSO / MFA</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="infra">
+            <div class="project-meta">Infrastructure</div>
+            <h3>Hybrid Storage &amp; Immutable Backup Pipeline</h3>
+            <p>
+              Engineered ZFS replication and object-locked off-site backups with automated restore testing,
+              reducing recovery time objectives (RTO) by 65%.
+            </p>
+            <ul class="tag-list">
+              <li>Linux / ZFS</li>
+              <li>S3 Object Lock</li>
+              <li>Bash / Python</li>
+            </ul>
+          </article>
+
+          <article class="card project-card" data-category="cloud">
+            <div class="project-meta">Cloud &amp; DevOps</div>
+            <h3>Full-Stack Observability &amp; Alert Triage</h3>
+            <p>
+              Unified metrics, logs, and synthetic uptime checks with Prometheus, Loki, and Grafana,
+              eliminating noisy alerts and trimming mean time to resolution (MTTR) by 40%.
+            </p>
+            <ul class="tag-list">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Alertmanager</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Certifications -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Experience &amp; Credentials</h2>
+          <p>Track record across production operations, migrations, and incident leadership.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2024 – Present</span>
+            <div>
+              <h3>Senior Systems &amp; Cloud Engineer</h3>
+              <p>Lead cloud automation, Kubernetes reliability, and disaster recovery exercises across core business applications.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2021 – 2024</span>
+            <div>
+              <h3>Infrastructure &amp; Network Administrator</h3>
+              <p>Managed hybrid Active Directory and Linux estates, site-to-site VPNs, firewall policies, and monitoring stacks.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">Certifications</span>
+            <div>
+              <h3>AWS Certified Solutions Architect – Associate · CompTIA Security+ · LFCS</h3>
+              <p>Focused on cloud security architecture, Linux systems administration, and operational resilience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Let’s Work Together</h2>
+          <p>
+            Available for systems engineering roles, infrastructure consulting, or technical collaborations.
+            Send a note below or reach out via LinkedIn and GitHub.
+          </p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Jordan Taylor" />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="jordan@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell me about your team, stack, or project..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Alex Rivera. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:alex@example.com">alex@example.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
